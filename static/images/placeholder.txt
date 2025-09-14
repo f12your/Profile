@@ -1,0 +1,13 @@
+# Hình ảnh placeholder
+
+Thư mục này dành cho các hình ảnh cá nhân:
+
+- profile.jpg: Ảnh đại diện (khuyến nghị 400x400px)
+- project1.jpg: Ảnh dự án 1 (khuyến nghị 600x400px)
+- project2.jpg: Ảnh dự án 2 (khuyến nghị 600x400px)
+- project3.jpg: Ảnh dự án 3 (khuyến nghị 600x400px)
+
+Để thêm ảnh thật, hãy:
+1. Đặt ảnh vào thư mục này
+2. Cập nhật đường dẫn trong HTML template
+3. Xóa file placeholder.txt này
